@@ -12,7 +12,7 @@ composer require medienbaecker/kirby-alter
 
 Requires Kirby 6+ and PHP 8.3+. For Kirby 5, use version 2.x from the `v5` branch.
 
-If you don’t use Composer, download this repository and copy it to `site/plugins/kirby-alter`.
+If you don’t use Composer, download this repository and copy it to `site/plugins/alter`.
 
 ## Quick start
 
