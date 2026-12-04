@@ -2,7 +2,7 @@
 	"name": "medienbaecker/kirby-alter",
 	"license": "MIT",
 	"type": "kirby-plugin",
-	"version": "2.5.1",
+	"version": "2.5.2",
 	"authors": [
 		{
 			"name": "Thomas Günther",
@@ -32,5 +32,10 @@
 			"src/",
 			"vendor/"
 		]
+	},
+	"extra": {
+		"kirby": {
+			"compatible": "^5.0"
+		}
 	}
 }
